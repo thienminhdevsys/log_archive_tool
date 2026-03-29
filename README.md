@@ -62,3 +62,13 @@ Cách dùng -C giúp archive không bị lưu cả đường dẫn tuyệt đố
 
 log_file="$archive_dir/archive_log.txt"
 echo "$(date +"%Y-%m-%d %H:%M:%S") - Archived $1 to $archive_dir/$archive_file" >> "$log_file"
+
+
+Để test 
+thienminh@Laptop-MinhThien:~/Project/log_archive_tool$ ./log-archive.sh /var/log
+
+----
+
+thienminh@Laptop-MinhThien:~/Project/log_archive_tool$ ls
+archived_logs  log-archive.sh  README.md
+--> Archived /var/log to ./archived_logs/logs_archive_20260329_213434.tar.gz
